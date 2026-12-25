@@ -2,6 +2,10 @@
 
 **Status: intentionally empty. No content has been migrated into this repository.**
 
+This is the repository reserved to become the Mori OS website. What that means, what it
+will contain and what has to be true before any of it is published is in *The direction*
+below; nothing has been built and nothing is online.
+
 ## Why it is empty
 
 Upstream splits documentation across two repositories, and neither is a clean source
@@ -22,14 +26,34 @@ Mori OS foundation documentation currently lives in
 [`mori-os`](https://github.com/Morii-OS/mori-os) — README, project vision, architecture,
 repository map, upstream attribution, development setup, migration status and roadmap.
 
-## Options, not yet decided
+## The direction, as of the Phase 3.5 planning
 
-1. **Docs-as-code here:** move `docs/` content into this repository, keep `mori-os` for
-   project and engineering documents, and generate the site from here.
-2. **Keep single-sourced in `mori-os`:** leave this repository empty (or archive it) and
-   publish the site from `mori-os/docs`.
-3. **Migrate the generator separately:** if the upstream site generator is identifiable and
-   separable from its output, bring the generator here and leave content in `mori-os`.
+Three options were written down here: move `docs/` here and generate the site from this
+repository; keep everything single-sourced in `mori-os` and publish from there; or migrate
+upstream's generator, if it could be separated from its output.
+
+The first one, with one change, is the plan now: **this repository becomes the website, and
+it does not become the source of the prose.** `mori-os` keeps `docs/` and each component
+repository keeps its own `README.md`; the site reads those files and renders them. A copied
+paragraph is a paragraph that goes stale the first time a pull request edits the original, and
+the only defence is to not have a second copy.
+
+The third option stayed an option and not a task: the generator was never in either upstream
+repository, only its output, and output with no source to regenerate it from is exactly what
+this repository must not become.
+
+What that means concretely — the six sections of the site, GitHub Pages rather than a bucket
+for HTML, why publishing has to require a human approval, the checks the build runs, and the
+order the work goes in — is written up as **`docs/WEBSITE.md` in
+[`mori-os`](https://github.com/Morii-OS/mori-os)**, currently open as that repository's
+[pull request #5](https://github.com/Morii-OS/mori-os/pull/5). Until that chain lands the plan
+lives in the pull request rather than on a `main` branch, which is why this file points at a
+PR instead of a path.
+
+**Nothing in this repository has been built, and no site is published.** Being the reserved
+repository is not the same as being started.
+
+## Still true
 
 Nothing here is referenced by `mori-packaging`, and no component expects this repository to
 exist. See `REPOSITORY_MAP.md` in
