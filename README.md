@@ -1,4 +1,6 @@
-# mori-documentation
+# Mori Documentation
+
+Mori OS documentation is currently written in [mori-os](https://github.com/Morii-OS/mori-os). This repository is the reserved destination for a documentation site of its own; it holds no migrated content yet.
 
 **Status: intentionally empty. No content has been migrated into this repository.**
 
